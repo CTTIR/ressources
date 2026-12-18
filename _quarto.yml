@@ -92,6 +92,7 @@ website:
 format:
   html:
     include-in-header:
+      - file: colour-mode.html
       - assets/plausible.html
     theme:
       light: [cosmo, assets/light.scss]
