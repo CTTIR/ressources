@@ -78,7 +78,7 @@ website:
 
   page-footer:
     left: |
-      © 2026 CTIR · Code [MIT](LICENSE) · Content [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+      © 2026 CTIR · Code [MIT](https://github.com/CTTIR/ressources/blob/main/LICENSE) · Content [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
     center:
       - href: impressum.qmd
         text: Impressum

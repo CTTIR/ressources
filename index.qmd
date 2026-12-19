@@ -55,4 +55,4 @@ Credits to the maintainers, communities, funders, and collaborators that make th
 
 ---
 
-Code on this site is released under the [MIT licence](LICENSE). Editorial content is released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Code on this site is released under the [MIT licence](https://github.com/CTTIR/ressources/blob/main/LICENSE). Editorial content is released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
