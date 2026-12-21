@@ -63,6 +63,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./assets/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -156,6 +157,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 .cttir-mode-panel button[aria-pressed=true]::after {content:"✓";margin-left:auto;}
 .cttir-mode-button:focus-visible,.cttir-mode-panel button:focus-visible {outline:2px solid currentColor;outline-offset:-3px;}
 .cttir-mode-ready .quarto-color-scheme-toggle,.cttir-mode-ready #dark-mode-toggle {display:none!important;}
+/* The navbar's colour variable is white although its background is white, so
+   set the icon colour from the active scheme: dark in light mode, light in dark. */
+.navbar .cttir-mode-button[data-scheme=light] {color:#23272b;}
+.navbar .cttir-mode-button[data-scheme=dark] {color:#e8e8e8;}
 @media print {.cttir-mode-panel,.cttir-mode-button {display:none!important;}}
 </style>
 <script>
