@@ -10,6 +10,7 @@ execute:
 
 website:
   title: "#ressources"
+  favicon: assets/favicon.svg
   description: "Curated computational biomedical research resources — CTIR (Computational Trauma and Tissue Injury Research)."
   site-url: https://cttir.github.io/ressources/
   repo-url: https://github.com/CTTIR/ressources
